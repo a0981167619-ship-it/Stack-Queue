@@ -1,0 +1,6 @@
+import queue
+q=queue.Queue(maxsize=6) #設定佇列的最大值為6
+
+for i in range(8):
+    q.put(i) #放入i到5時,會停止放入
+    print(i)
