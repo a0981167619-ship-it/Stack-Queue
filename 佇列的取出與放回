@@ -1,0 +1,11 @@
+import queue
+q=queue.Queue()
+q.put(23)
+q.put(36) #放入數值到佇列中
+q.put(89)
+
+print(q.empty()) #輸出佇列狀態(目前佇列不為空)
+q.get(23)
+q.get(36)
+q.get(89)
+print(q.empty()) #目前佇列為空,則傳回True
