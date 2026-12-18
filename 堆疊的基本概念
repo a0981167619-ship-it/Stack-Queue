@@ -1,0 +1,17 @@
+A=[]
+A.append('1') #添加1
+print(A) #印出結果
+A.append('2') #添加2
+print(A)
+A.append('3') #添加3
+print(A)
+
+#移除
+A.pop()
+print(A)
+
+A.pop()
+print(A)
+
+A.pop()
+print(A)
